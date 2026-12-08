@@ -10,16 +10,16 @@ fake_cities = ['Metropolis', 'Eerie', "King's Landing", 'Sunnydale', 'Bedrock', 
 
 states = ['AL', 'AK', 'AZ', 'AR', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'ID', 'IL', 'IN', 'IA', 'KS', 'KY', 'LA', 'ME', 'MD', 'MA', 'MI', 'MN', 'MS', 'MO', 'MT', 'NE', 'NV', 'NH', 'NJ', 'NM', 'NY', 'NC', 'ND', 'OH', 'OK', 'OR', 'PA', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VT', 'VA', 'WA', 'WV', 'WI', 'WY']
 class Name:
-    def __init__(self, num=1)
+    def __init__(self, num=1):
        self.num = num
-    def first_name(self)
+    def first_name(self):
         for i in range(self.num):
             first = random.choice(fname)
             print(first)
     def last_name(self):
         for i in range(self.num):
-        last = random.choice(lname)
-        print last
+            last = random.choice(lname)
+            print(last)
     def full_name(self):
         for i in range(self.num):
             last = random.choice(lname)
