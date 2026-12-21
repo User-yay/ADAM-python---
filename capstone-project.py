@@ -15,7 +15,7 @@ def start_game():
     show_score()
     while wanna_play.lower() == "yes":
         try:
-            guess = input("guess a number between 1-100")
+            guess = input("guess a number between 1-10000000000000")
             if int(guess) < 1 or int(guess) > 100:
                 raise ValueError("Please guess the number correctly")
             if int(guess) == random_number:
